@@ -1,0 +1,128 @@
+{
+  "bids": [
+    {
+      "price_r": {
+        "n": 10000000,
+        "d": 562581
+      },
+      "price": "17.7752181",
+      "amount": "213.1996406"
+    },
+    {
+      "price_r": {
+        "n": 9545,
+        "d": 537
+      },
+      "price": "17.7746741",
+      "amount": "1249.9999988"
+    },
+    {
+      "price_r": {
+        "n": 2183,
+        "d": 123
+      },
+      "price": "17.7479675",
+      "amount": "2499.9999986"
+    },
+    {
+      "price_r": {
+        "n": 3314,
+        "d": 189
+      },
+      "price": "17.5343915",
+      "amount": "9999.9999991"
+    },
+    {
+      "price_r": {
+        "n": 1,
+        "d": 2147483647
+      },
+      "price": "0.0000000",
+      "amount": "0.0000010"
+    }
+  ],
+  "asks": [
+    {
+      "price_r": {
+        "n": 2000000,
+        "d": 112181
+      },
+      "price": "17.8283310",
+      "amount": "7.3545949"
+    },
+    {
+      "price_r": {
+        "n": 287027,
+        "d": 16099
+      },
+      "price": "17.8288714",
+      "amount": "28.0444000"
+    },
+    {
+      "price_r": {
+        "n": 25549,
+        "d": 1433
+      },
+      "price": "17.8290300",
+      "amount": "75.0000000"
+    },
+    {
+      "price_r": {
+        "n": 107188,
+        "d": 6003
+      },
+      "price": "17.8557388",
+      "amount": "150.0000000"
+    },
+    {
+      "price_r": {
+        "n": 168172,
+        "d": 9307
+      },
+      "price": "18.0694101",
+      "amount": "600.0000000"
+    },
+    {
+      "price_r": {
+        "n": 10000,
+        "d": 63
+      },
+      "price": "158.7301587",
+      "amount": "22.1114698"
+    },
+    {
+      "price_r": {
+        "n": 5000000,
+        "d": 2799
+      },
+      "price": "1786.3522687",
+      "amount": "16.0000000"
+    },
+    {
+      "price_r": {
+        "n": 5000000,
+        "d": 317
+      },
+      "price": "15772.8706625",
+      "amount": "8.0000000"
+    },
+    {
+      "price_r": {
+        "n": 2147483647,
+        "d": 1
+      },
+      "price": "2147483647.0000000",
+      "amount": "0.0000008"
+    }
+  ],
+  "base": {
+    "asset_type": "credit_alphanum4",
+    "asset_code": "USDC",
+    "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN"
+  },
+  "counter": {
+    "asset_type": "credit_alphanum4",
+    "asset_code": "ZARZ",
+    "asset_issuer": "GAROH4EV3WVVTRQKEY43GZK3XSRBEYETRVZ7SVG5LHWOAANSMCTJBB3U"
+  }
+}
